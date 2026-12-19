@@ -4,7 +4,9 @@
 
 I build web products end to end, from product discovery to the API, the interface and the infrastructure it runs on.
 
-At [Fiscozen](https://www.fiscozen.it) I own a section of the product that helps Italian freelancers and sole traders manage their tax obligations. Before that, I worked on back-end systems at Enegan and spent six years at Etruria P.A.
+At [Fiscozen](https://www.fiscozen.it) I own a section of the product that helps Italian freelancers and sole traders manage their tax obligations. I work across the stack and take part in product discovery, so I'm there from the first question to the release.
+
+I'm curious by nature, and new technologies are what keep me going. When something new comes out, I want to try it, understand how it works and find out what it's good for.
 
 ### What I work with
 
@@ -19,6 +21,10 @@ At [Fiscozen](https://www.fiscozen.it) I own a section of the product that helps
 - **Front end:** Vue components and interfaces
 - **Infrastructure:** Kubernetes, AWS, Pulumi, CI/CD
 - **AI tools:** part of how I write code every day
+
+### My streak
+
+<a href="https://git.io/streak-stats"><img src="./profile/streak.svg" alt="GitHub streak" /></a>
 
 <!-- Replace the placeholders, then delete this line and the closing one below to publish these sections.
 
