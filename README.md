@@ -1,20 +1,33 @@
-### Hi there 👋
+# Andrea Pecoraro
 
+**Senior Software Engineer · Product Builder**, based in Tuscany, Italy
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Andrepec97&theme=dark&hide_border=true&card_width=500)](https://git.io/streak-stats)
-[![trophy](https://github-profile-trophy.vercel.app/?username=Andrepec97&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
+I build web products end to end, from product discovery to the API, the interface and the infrastructure it runs on.
 
-<!--
-**Andrepec97/Andrepec97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+At [Fiscozen](https://www.fiscozen.it) I own a section of the product that helps Italian freelancers and sole traders manage their tax obligations. Before that, I worked on back-end systems at Enegan and spent six years at Etruria P.A.
 
-Here are some ideas to get you started:
+### What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=flat-square&logo=pulumi&logoColor=white)
+
+- **Back end:** REST APIs in Python and Django
+- **Front end:** Vue components and interfaces
+- **Infrastructure:** Kubernetes, AWS, Pulumi, CI/CD
+- **AI tools:** part of how I write code every day
+
+<!-- Replace the placeholders, then delete this line and the closing one below to publish these sections.
+
+### Selected projects
+
+- [**project-name**](https://github.com/Andrepec97/project-name): what it does and who it is for, in one line
+
+### Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [Email](mailto:YOUR-EMAIL)
+
 -->
